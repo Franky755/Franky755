@@ -60,7 +60,7 @@ I'm Tran Hiep (Franky), a software engineer in Vietnam. I work directly with cli
   </tr>
 </table>
 
-**More client work:** [ChămSóc247](https://devbyfranky.com/projects/chamsoc247), home healthcare booking with a CRM lead pipeline · [MULTI-CONTRACTS](https://devbyfranky.com/projects/multi-contracts), contract and inventory CRM for a façade company in Singapore · [Soul of the Forest](https://devbyfranky.com/projects/soul), event tickets with QR entry · [Civi](https://devbyfranky.com/projects/civi), a job board theme with 1,300+ sales on ThemeForest · [all projects](https://devbyfranky.com/projects)
+**More work:** [ChămSóc247](https://devbyfranky.com/projects/chamsoc247), home healthcare booking with a CRM lead pipeline · [MULTI-CONTRACTS](https://devbyfranky.com/projects/multi-contracts), contract and inventory CRM for a façade company in Singapore · [Soul of the Forest](https://devbyfranky.com/projects/soul), event tickets with QR entry · [Civi](https://devbyfranky.com/projects/civi), a job board theme with 1,300+ sales on ThemeForest · [all projects](https://devbyfranky.com/projects)
 
 ## How I work with a client team
 
